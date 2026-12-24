@@ -46,6 +46,7 @@ function analyzeWithClaude(emailData) {
     (response) => {
       if (response.error) {
         console.log("Error:", response.error);
+        showError("Error in scanning email")
       } else {
        console.log("Claude's analysis:", response.result);
         showBanner(response.result);
@@ -146,7 +147,7 @@ setupLinkHover();
 function calculateScore(flags) {
   const weights = {
     "domain spoofing": -40,
-    "sender mismatch": -30
+    "sender mismatch": -30,
     "homoglyph": -35,
     "link mismatch": -30,
     "requests credentials": -25,
@@ -170,7 +171,22 @@ function calculateScore(flags) {
   });
   return Math.max(0, Math.min(100, score));
 }
-
+function showError (message) {
+    document.getElementById("phishguard-banner")?.remove();
+    const errorBanner = document.createElement('div');
+    errorBanner.id = "phishguard-banner";
+    errorBanner.className = `phishguard-banner pg-warn`;
+    errorBanner.textContent = message;
+    const emailBody = document.querySelector("div.a3s");
+    console.log("Email body found:", emailBody);
+    if (emailBody) {
+      emailBody.parentElement.insertBefore(errorBanner, emailBody);
+      console.log("Banner inserted!");
+    } else {
+      console.log("Could not find email body to insert banner");
+      document.body.prepend(errorBanner);
+    }
+}
 function showBanner(result) {
   document.getElementById("phishguard-banner")?.remove();
 
