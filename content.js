@@ -146,6 +146,7 @@ setupLinkHover();
 function calculateScore(flags) {
   const weights = {
     "domain spoofing": -40,
+    "sender mismatch": -30
     "homoglyph": -35,
     "link mismatch": -30,
     "requests credentials": -25,
