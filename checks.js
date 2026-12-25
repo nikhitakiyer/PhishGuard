@@ -16,7 +16,7 @@ function getDomain(address) {
     if (!address.startsWith("http")){
         address = "https://" + address;
     }
-    return new URL(address).hostname;
+    return new URL(address).hostname.replace("www.", "");
 }
 
 function findMismatches(){
