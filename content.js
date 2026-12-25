@@ -41,6 +41,7 @@ observer.observe(document.body, {
 });
 
 function analyzeWithClaude(emailData) {
+  showLoading();
   chrome.runtime.sendMessage(
     { type: "ANALYZE_EMAIL", data: emailData },
     (response) => {
@@ -49,6 +50,9 @@ function analyzeWithClaude(emailData) {
         showError("Error in scanning email")
       } else {
        console.log("Claude's analysis:", response.result);
+       if (findMismatches().length>0){
+        response.result.flags.push("link mismatch")
+       }
         showBanner(response.result);
       }
     }
@@ -229,4 +233,21 @@ function showBanner(result) {
     console.log("Could not find email body to insert banner");
     document.body.prepend(banner);
   }
+}
+
+function showLoading(){
+  document.getElementById("phishguard-banner")?.remove();
+    const loadingBanner = document.createElement('div');
+    loadingBanner.id = "phishguard-banner";
+    loadingBanner.className = `phishguard-banner pg-loading`;
+    loadingBanner.textContent = "Analyzing...";
+    const emailBody = document.querySelector("div.a3s");
+    console.log("Email body found:", emailBody);
+    if (emailBody) {
+      emailBody.parentElement.insertBefore(loadingBanner, emailBody);
+      console.log("Loading Banner inserted!");
+    } else {
+      console.log("Could not find email body to insert banner");
+      document.body.prepend(loadingBanner);
+    }
 }

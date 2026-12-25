@@ -3,8 +3,7 @@
   align-items: flex-start !important;
   gap: 10px !important;
   padding: 10px 14px !important;
-  font-family: Arial, sans-serif !important;
-  font-size: 13px !important;
+  font-family: "Google Sans", Roboto, Arial, sans-serif !important;  font-size: 13px !important;
   border-bottom: 0.5px solid #e0e0e0 !important;
   margin-bottom: 8px !important;
   border-radius: 6px !important;
@@ -13,6 +12,8 @@
 #phishguard-banner.pg-safe { background: #e6f4ea !important; border-color: #a8d5b5 !important; }
 #phishguard-banner.pg-warn { background: #fff8e1 !important; border-color: #ffe082 !important; }
 #phishguard-banner.pg-risk { background: #fce8e6 !important; border-color: #f5c6c2 !important; }
+#phishguard-banner.pg-loading { background: #e8f0fe !important; border-color: #aecbfa; animation: pg-pulse 1.5s infinite !important; font-size: 18px !important;
+font-weight: bold !important;}
 
 .pg-badge {
   width: 36px !important; height: 36px !important;
@@ -38,3 +39,7 @@
 .pg-risk .pg-pill { background: #fad2cf !important; color: #c5221f !important; }
 .pg-warn .pg-pill { background: #fff0b3 !important; color: #8a6500 !important; }
 .pg-explain { font-size: 12px !important; color: #555 !important; line-height: 1.5 !important; }
+
+@keyframes pg-pulse {
+  50% { opacity: 0.5; }
+}
