@@ -65,7 +65,6 @@ For "explanation": 1-2 neutral factual sentences describing what this email trie
     });
 
     const data = await response.json();
-    console.log("API response:", JSON.stringify(data));
     const text = data.content[0].text;
     const clean = text.replace(/```json\n?|\n?```/g, "").trim();
     const result = JSON.parse(clean);
