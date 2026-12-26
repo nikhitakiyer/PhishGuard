@@ -43,3 +43,15 @@ font-weight: bold !important;}
 @keyframes pg-pulse {
   50% { opacity: 0.5; }
 }
+
+#phishguard-scan-button {
+  background: #1a73e8 !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 8px 14px !important;
+  margin-bottom: 10px !important;
+  font-family: "Google Sans", Roboto, Arial, sans-serif !important;
+  font-size: 13px !important;
+  cursor: pointer !important;
+}

@@ -26,6 +26,9 @@ let currentEmailId = null;
 const observer = new MutationObserver(() => {
   const emailBody = document.querySelector("div.a3s");
   if (emailBody) {
+    if (!document.getElementById("phishguard-scan-button") &&
+      !document.getElementById("phishguard-banner")) {
+    addScanButton(); }
     const emailId = emailBody.id || emailBody.getAttribute("id") || emailBody.innerText.slice(0, 50);
     if (emailId !== currentEmailId) {
       currentEmailId = emailId;
@@ -47,7 +50,8 @@ function analyzeWithClaude(emailData) {
     (response) => {
       if (response.error) {
         console.log("Error:", response.error);
-        showError("Error in scanning email")
+        showError("Error in scanning email");
+        addScanButton();
       } else {
        console.log("Claude's analysis:", response.result);
        if (findMismatches().length>0){
@@ -236,6 +240,7 @@ function showBanner(result) {
 }
 
 function showLoading(){
+  document.getElementById("phishguard-scan-button")?.remove();
   document.getElementById("phishguard-banner")?.remove();
     const loadingBanner = document.createElement('div');
     loadingBanner.id = "phishguard-banner";
