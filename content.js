@@ -18,7 +18,7 @@ function getEmailData() {
   console.log("Sender:", sender);
   console.log("Body:", body);
 
-  return { subject, sender, body };
+  return { subject, sender, body, senderName: getSender().name };
 }
 
 let currentEmailId = null;

@@ -28,3 +28,9 @@ function findMismatches(){
     }
     return mismatches;
 }
+
+function getSender(){
+    const email = document.querySelector("span.gD")?.getAttribute("email");
+    const name = document.querySelector("span.gD")?.getAttribute("name");
+    return { email:email, name:name };
+}
