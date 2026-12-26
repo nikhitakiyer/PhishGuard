@@ -203,7 +203,7 @@ function showBanner(result) {
     ? "Take a breath — this email wants you to act fast. It can wait 10 minutes."
     : isWarn
     ? "A few things caught our attention. No need to panic, just take a look."
-    : "Nothing suspicious detected.";
+    : "Nothing stood out to us. Were you expecting this email?";
 
   const banner = document.createElement("div");
   banner.id = "phishguard-banner";
