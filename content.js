@@ -251,3 +251,24 @@ function showLoading(){
       document.body.prepend(loadingBanner);
     }
 }
+
+function addScanButton(){
+  const scanButton = document.createElement("button");
+  scanButton.textContent = "Scan with PhishGuard"
+  scanButton.id = "phishguard-scan-button";
+  scanButton.addEventListener("click", () => {
+  scanButton.remove()
+  scanComplete = true;
+  const emailData = getEmailData();
+  analyzeWithClaude(emailData);
+});
+const emailBody = document.querySelector("div.a3s");
+    console.log("Email body found:", emailBody);
+    if (emailBody) {
+      emailBody.parentElement.insertBefore(scanButton, emailBody);
+      console.log("Loading Banner inserted!");
+    } else {
+      console.log("Could not find email body to insert button");
+      document.body.prepend(scanButton);
+    }
+}
