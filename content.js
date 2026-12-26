@@ -164,7 +164,7 @@ function calculateScore(flags) {
     "authority manipulation": -15,
     "first time sender": -10,
     "unexpected attachment": -10,
-    "unusual request": -10,
+    "unusual request": -25,
   };
   let score = 100;
   flags.forEach(flag => {

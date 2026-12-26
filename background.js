@@ -39,8 +39,8 @@ Use this definition of flags:
 - "requests credentials": attempts to have the recipient send sensitive account information; includes passwords, login codes, and sign in links, etc.Not for emails that only deliver a code or password reset the reader asked for.
 - "requests sensitive info": requests the user to provide sensitive personal information; includes SSNs, card numbers, bank information, etc.
 - "authority manipulation": sender presents themself as an authority figure to scare the recipient into performing an action
-- "threat of loss": provokes the recipient to act based on the threat of losing something, such as account access
-- "fear induction": provokes the recipient to act based on fear of a negative consequence occurring; Not for losing something, use threat of loss for that.
+- "threat of loss": provokes the recipient to act based on the threat of losing something, such as account access. Not for ordinary account notices, such as storage being full or a trial ending, when the sender's address fits the company. If the address does not fit, still use this flag.
+- "fear induction": provokes the recipient to act based on fear of a negative consequence occurring; Not for losing something, use threat of loss for that; Not for ordinary account notices, such as storage being full or a trial ending, when the sender's address fits the company. If the address does not fit, still use this flag.
 - "unexpected attachment": the message pushes the reader to open an attached file without a clear reason for it. Not for ordinary receipts, shared notes or files the reader seems to have asked for.
 - "unusual request": the sender asks the recipient to do something that a legitimate sender likely would not
 

@@ -1,11 +1,11 @@
 function getLinks() {
     const links = document.querySelectorAll("div.a3s a[href]");
 
-    for (const link of links) {
+    /* for (const link of links) {
         console.log(link.innerText, link.href);
-    }
+    }*/
 
-    return links;
+    return links; 
 }
 
 function looksLikeUrl(text) {
@@ -22,7 +22,7 @@ function getDomain(address) {
 function findMismatches(){
     const mismatches = [];
     for (const link of getLinks()){
-        if (looksLikeUrl(link.innerText) && getDomain(link.innerText)!==getDomain(link.href)){
+        if (looksLikeUrl(link.innerText) && getDomain(link.innerText)!==getDomain(link.href)&& !getDomain(link.href).endsWith("." + getDomain(link.innerText))){
             mismatches.push(link);
         }
     }
