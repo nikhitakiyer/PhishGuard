@@ -2,7 +2,7 @@
 A Chrome extension that uses Claude to flag phishing in Gmail and get people to pause before they click.
 
 ## The Problem
-Phishing emails are a widespread issue for people, universities, and companies. Phishing uses social engineering tactics that influence people through human psychology, bypassing technical controls, allowing attackers to easily manipulate their targets into giving out their sensitive information, clicking links, and installing malware. 
+Phishing emails are a widespread issue for people, universities, and companies. Phishing uses social engineering tactics that influence people through human psychology, which bypasses technical controls and allows attackers to easily manipulate their targets into giving out their sensitive information, clicking links, and installing malware. 
 
 ## The Solution
 PhishGuard is a tool that directly scans emails for common phishing red flags and displays a trust score, in the form of a Google Chrome browser extension. It uses technical checks and Claude API to check for inconsistencies and common social engineering indicators and language. Hackers attempt to use panic, trust, or excitement to make their targets act without thinking. PhishGuard combats this by interrupting this loop and reminding the user to think before they click or act. The extension places a button above the email and a pop up when hovering over a link to scan the email through PhishGuard. The scan runs checks on the sender, links, and email contents to output a trust score with a justification and red flags.
