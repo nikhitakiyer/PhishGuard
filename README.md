@@ -14,8 +14,8 @@ The screenshots below will demonstrate how the extension works:
 #### Figure 2: A legitimate email shows a green banner with a high score and "Nothing suspicious detected."
 <img width="1986" height="930" alt="image" src="https://github.com/user-attachments/assets/9d8b2f72-7b68-4e88-a38b-9ac2ac246e05" />
 
-#### Figure 3: A phishing email shows a red banner, low scores, red flags, and a justification. It reminds the user to take a breath and wait 10 minutes to break the panic loop
-<img width="2374" height="852" alt="image" src="https://github.com/user-attachments/assets/44197654-e6eb-4c9c-a001-968e00c34778" />
+#### Figure 3: A phishing email shows a red banner, low scores, red flags, and a justification. It reminds the user to take a breath and wait 10 minutes to break the panic loop (Test email was a phishing sample I sent to myself)
+<img width="1998" height="698" alt="image" src="https://github.com/user-attachments/assets/96d659c2-2165-4745-9537-cdc6058f1b61" />
 
 #### Figure 4: An email that is suspicious gets an intermediate score with a yellow banner and flags to pay attention to
 <img width="2246" height="1266" alt="image" src="https://github.com/user-attachments/assets/0e211971-afd6-4fcd-8eb6-839c4ec8de52" />
