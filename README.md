@@ -9,10 +9,10 @@ PhishGuard is a tool that directly scans emails for common phishing red flags an
 The screenshots below will demonstrate how the extension works:
 
 #### Figure 1: When opening any email, PhishGuard shows a "Scan With PhishGuard" button, and a pop up on hover. Both buttons start a scan.
-<img width="2854" height="1448" alt="image" src="https://github.com/user-attachments/assets/3d23246a-8223-4ecc-ba89-63732091fdb6" />
+<img width="2854" height="1448" alt="image" src="https://github.com/user-attachments/assets/5f72147a-415d-4337-9bf8-40b1de81157d" />
 
 #### Figure 2: A legitimate email shows a green banner with a high score and "Nothing suspicious detected."
-<img width="2356" height="1110" alt="image" src="https://github.com/user-attachments/assets/8063040b-d2e3-4579-b7d3-4b0cb2fd0976" />
+<img width="1986" height="930" alt="image" src="https://github.com/user-attachments/assets/9d8b2f72-7b68-4e88-a38b-9ac2ac246e05" />
 
 #### Figure 3: A phishing email shows a red banner, low scores, red flags, and a justification. It reminds the user to take a breath and wait 10 minutes to break the panic loop
 <img width="2374" height="852" alt="image" src="https://github.com/user-attachments/assets/44197654-e6eb-4c9c-a001-968e00c34778" />
